@@ -44,7 +44,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
 
           <footer className="mt-12 border-t border-slate-200/70 py-8 text-sm text-slate-600">
             <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-              <div>Built for the PRD: Subscription + Scores + Monthly Draws + Charity.</div>
+              {/* <div>Built for the PRD: Subscription + Scores + Monthly Draws + Charity.</div> */}
               <div className="text-xs">Not affiliated with any real charities in this demo.</div>
             </div>
           </footer>
